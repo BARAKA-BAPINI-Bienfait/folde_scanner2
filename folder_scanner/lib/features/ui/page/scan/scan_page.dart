@@ -256,7 +256,6 @@ class _FolderCard extends StatelessWidget {
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
                         style: TextStyle(
-                          //fontFamily: "JetBrainsMono",
                           fontFamily: "Inter",
                           fontSize: 13,
                           color: path == null

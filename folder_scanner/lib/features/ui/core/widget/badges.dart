@@ -45,27 +45,20 @@ class SeverityBadge extends StatelessWidget {
   Widget build(BuildContext context) {
     switch (severity) {
       case Severity.critical:
-        return const StatusBadge(
-          text: "Critique",
-          //background: DefaultColors.danger,
-          foreground: Colors.white,
-        );
+        return const StatusBadge(text: "Critique", foreground: Colors.white);
       case Severity.high:
         return const StatusBadge(
           text: "Élevée",
-          //background: DefaultColors.warningBg,
           foreground: DefaultColors.warningFg,
         );
       case Severity.medium:
         return const StatusBadge(
           text: "Moyenne",
-          //background: DefaultColors.border,
           foreground: DefaultColors.ink,
         );
       case Severity.low:
         return const StatusBadge(
           text: "Faible",
-          //background: DefaultColors.border,
           foreground: DefaultColors.muted,
         );
     }
@@ -83,13 +76,11 @@ class ScanStatusBadge extends StatelessWidget {
       case ScanStatus.vulnerable:
         return const StatusBadge(
           text: "Vulnérable",
-          //background: DefaultColors.dangerBg,
           foreground: DefaultColors.dangerFg,
         );
       case ScanStatus.safe:
         return const StatusBadge(
           text: "Sain",
-          //background: DefaultColors.successBg,
           foreground: DefaultColors.successFg,
         );
     }
@@ -107,19 +98,16 @@ class SyncBadge extends StatelessWidget {
       case SyncStatus.upToDate:
         return const StatusBadge(
           text: "À jour",
-          // background: DefaultColors.successBg,
           foreground: DefaultColors.successFg,
         );
       case SyncStatus.localCopy:
         return const StatusBadge(
           text: "Copie locale",
-          //background: DefaultColors.warningBg,
           foreground: DefaultColors.warningFg,
         );
       case SyncStatus.notInitialized:
         return const StatusBadge(
           text: "Non initialisée",
-          //background: DefaultColors.border,
           foreground: DefaultColors.muted,
         );
     }

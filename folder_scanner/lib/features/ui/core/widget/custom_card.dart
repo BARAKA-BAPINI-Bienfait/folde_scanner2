@@ -63,7 +63,7 @@ class CounterCard extends StatelessWidget {
                     fontWeight: FontWeight.w600,
                   ),
                 ),
-                //const SizedBox(height: 6),
+
                 const SizedBox(height: 2),
                 Text(
                   "$value",
@@ -100,10 +100,7 @@ class IconCircle extends StatelessWidget {
     return Container(
       width: 40,
       height: 40,
-      decoration: const BoxDecoration(
-        // color: DefaultColors.border,
-        shape: BoxShape.circle,
-      ),
+      decoration: const BoxDecoration(shape: BoxShape.circle),
       child: Icon(icon, color: DefaultColors.accent, size: 25),
     );
   }

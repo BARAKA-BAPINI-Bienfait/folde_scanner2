@@ -2,7 +2,6 @@ import 'package:material_ui/material_ui.dart';
 
 class DefaultColors {
   // Fonds
-  //static const background = Color(0xFF0B111E);
   static const background = Color.fromARGB(255, 184, 193, 202);
   static const inkerwhi = Color(0xFFE2E8F0);
   static const surface = Color(0xFF141E33);
@@ -11,8 +10,6 @@ class DefaultColors {
 
   // Textes et lignes
   static const ink = Color.fromARGB(255, 255, 255, 255);
-  //static const ink = Color(0xFFE2E8F0);
-  //static const muted = Color(0xFF94A3B8);
   static const muted = Color.fromARGB(255, 104, 102, 102);
   static const border = Color(0xFF24314D);
 

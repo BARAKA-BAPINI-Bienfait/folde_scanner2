@@ -557,7 +557,7 @@ class _DetailPanel extends StatelessWidget {
                 StatusBadge(
                   text:
                       "Correspondance : ${current.matchPercent.toStringAsFixed(0)} %",
-                  //background: DefaultColors.border,
+
                   foreground: DefaultColors.ink,
                 ),
                 const SizedBox(width: 8),

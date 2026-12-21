@@ -16,10 +16,7 @@ class Sidebar extends StatelessWidget {
       width: 220,
       height: double.infinity,
       padding: const EdgeInsets.all(16),
-      decoration: BoxDecoration(
-        color: DefaultColors.surface,
-        //borderRadius: BorderRadius.circular(5),
-      ),
+      decoration: BoxDecoration(color: DefaultColors.surface),
       child: ListenableBuilder(
         listenable: Listenable.merge([navigation, session]),
         builder: (context, _) {
@@ -30,7 +27,7 @@ class Sidebar extends StatelessWidget {
               const SizedBox(height: 28),
               _NavItem(
                 icon: Icons.qr_code_scanner,
-                //icon: Icons.radar,
+
                 label: "Scan",
                 selected: navigation.index == 0,
                 onTap: () => navigation.goTo(0),
