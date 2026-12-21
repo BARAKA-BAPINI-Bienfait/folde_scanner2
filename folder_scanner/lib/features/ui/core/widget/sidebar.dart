@@ -18,7 +18,7 @@ class Sidebar extends StatelessWidget {
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
         color: DefaultColors.surface,
-        borderRadius: BorderRadius.circular(20),
+        //borderRadius: BorderRadius.circular(5),
       ),
       child: ListenableBuilder(
         listenable: Listenable.merge([navigation, session]),
@@ -29,14 +29,15 @@ class Sidebar extends StatelessWidget {
               const _Logo(),
               const SizedBox(height: 28),
               _NavItem(
-                icon: Icons.radar,
+                icon: Icons.qr_code_scanner,
+                //icon: Icons.radar,
                 label: "Scan",
                 selected: navigation.index == 0,
                 onTap: () => navigation.goTo(0),
               ),
               const SizedBox(height: 6),
               _NavItem(
-                icon: Icons.fact_check_outlined,
+                icon: Icons.fact_check,
                 label: "Résultats",
                 selected: navigation.index == 1,
                 badge: session.report?.results.length,
@@ -58,16 +59,12 @@ class _Logo extends StatelessWidget {
     return Row(
       children: [
         Container(
-          width: 36,
-          height: 36,
-          decoration: const BoxDecoration(
-            color: DefaultColors.accent,
-            shape: BoxShape.circle,
-          ),
+          width: 42,
+          height: 42,
           child: const Icon(
             Icons.shield_outlined,
             color: Colors.white,
-            size: 20,
+            size: 30,
           ),
         ),
         const SizedBox(width: 10),
@@ -75,16 +72,16 @@ class _Logo extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Text(
-              "VulnScan",
+              "FoldScan",
               style: TextStyle(
-                color: DefaultColors.ink,
+                color: DefaultColors.inkerwhi,
                 fontSize: 15,
                 fontWeight: FontWeight.w700,
               ),
             ),
             Text(
               "Audit local",
-              style: TextStyle(color: DefaultColors.muted, fontSize: 11),
+              style: TextStyle(color: DefaultColors.inkerwhi, fontSize: 11),
             ),
           ],
         ),
@@ -113,25 +110,21 @@ class _NavItem extends StatelessWidget {
     final count = badge ?? 0;
     return Material(
       color: selected ? DefaultColors.card : Colors.transparent,
-      borderRadius: BorderRadius.circular(14),
+      //borderRadius: BorderRadius.circular(14),
       child: InkWell(
-        borderRadius: BorderRadius.circular(14),
+        //borderRadius: BorderRadius.circular(5),
         onTap: onTap,
         child: Padding(
           padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 9),
           child: Row(
             children: [
               Container(
-                width: 30,
-                height: 30,
-                decoration: BoxDecoration(
-                  color: selected ? DefaultColors.accent : DefaultColors.field,
-                  shape: BoxShape.circle,
-                ),
                 child: Icon(
                   icon,
-                  size: 16,
-                  color: selected ? Colors.white : DefaultColors.muted,
+                  size: 20,
+                  color: selected
+                      ? Colors.white
+                      : const Color.fromARGB(255, 105, 114, 126),
                 ),
               ),
               const SizedBox(width: 10),
@@ -139,7 +132,9 @@ class _NavItem extends StatelessWidget {
                 child: Text(
                   label,
                   style: TextStyle(
-                    color: selected ? DefaultColors.ink : DefaultColors.muted,
+                    color: selected
+                        ? DefaultColors.inkerwhi
+                        : const Color.fromARGB(255, 144, 142, 142),
                     fontSize: 14,
                     fontWeight: selected ? FontWeight.w600 : FontWeight.w500,
                   ),

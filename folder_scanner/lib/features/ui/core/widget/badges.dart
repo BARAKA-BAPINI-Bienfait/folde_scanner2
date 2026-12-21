@@ -6,13 +6,13 @@ import 'package:material_ui/material_ui.dart';
 
 class StatusBadge extends StatelessWidget {
   final String text;
-  final Color background;
+  //final Color background;
   final Color foreground;
 
   const StatusBadge({
     super.key,
     required this.text,
-    required this.background,
+    //required this.background,
     required this.foreground,
   });
 
@@ -21,7 +21,7 @@ class StatusBadge extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 10),
       decoration: BoxDecoration(
-        color: background,
+        //color: background,
         borderRadius: BorderRadius.circular(20),
       ),
       child: Text(
@@ -47,25 +47,25 @@ class SeverityBadge extends StatelessWidget {
       case Severity.critical:
         return const StatusBadge(
           text: "Critique",
-          background: DefaultColors.danger,
+          //background: DefaultColors.danger,
           foreground: Colors.white,
         );
       case Severity.high:
         return const StatusBadge(
           text: "Élevée",
-          background: DefaultColors.warningBg,
+          //background: DefaultColors.warningBg,
           foreground: DefaultColors.warningFg,
         );
       case Severity.medium:
         return const StatusBadge(
           text: "Moyenne",
-          background: DefaultColors.border,
+          //background: DefaultColors.border,
           foreground: DefaultColors.ink,
         );
       case Severity.low:
         return const StatusBadge(
           text: "Faible",
-          background: DefaultColors.border,
+          //background: DefaultColors.border,
           foreground: DefaultColors.muted,
         );
     }
@@ -83,13 +83,13 @@ class ScanStatusBadge extends StatelessWidget {
       case ScanStatus.vulnerable:
         return const StatusBadge(
           text: "Vulnérable",
-          background: DefaultColors.dangerBg,
+          //background: DefaultColors.dangerBg,
           foreground: DefaultColors.dangerFg,
         );
       case ScanStatus.safe:
         return const StatusBadge(
           text: "Sain",
-          background: DefaultColors.successBg,
+          //background: DefaultColors.successBg,
           foreground: DefaultColors.successFg,
         );
     }
@@ -107,19 +107,19 @@ class SyncBadge extends StatelessWidget {
       case SyncStatus.upToDate:
         return const StatusBadge(
           text: "À jour",
-          background: DefaultColors.successBg,
+          // background: DefaultColors.successBg,
           foreground: DefaultColors.successFg,
         );
       case SyncStatus.localCopy:
         return const StatusBadge(
           text: "Copie locale",
-          background: DefaultColors.warningBg,
+          //background: DefaultColors.warningBg,
           foreground: DefaultColors.warningFg,
         );
       case SyncStatus.notInitialized:
         return const StatusBadge(
           text: "Non initialisée",
-          background: DefaultColors.border,
+          //background: DefaultColors.border,
           foreground: DefaultColors.muted,
         );
     }

@@ -247,7 +247,7 @@ class _EmptyState extends StatelessWidget {
             Text(
               "Aucun logiciel connu trouvé",
               style: TextStyle(
-                color: DefaultColors.ink,
+                color: DefaultColors.inkerwhi,
                 fontSize: 18,
                 fontWeight: FontWeight.w600,
               ),
@@ -259,7 +259,7 @@ class _EmptyState extends StatelessWidget {
                 "Aucun dossier analysé ne correspond aux signatures connues. "
                 "Vérifiez le chemin sélectionné ou mettez à jour la base de signatures.",
                 textAlign: TextAlign.center,
-                style: TextStyle(color: DefaultColors.muted, fontSize: 13),
+                style: TextStyle(color: DefaultColors.inkerwhi, fontSize: 13),
               ),
             ),
             SizedBox(height: 20),
@@ -286,7 +286,7 @@ class _NoScanYet extends StatelessWidget {
           Text(
             "Aucun scan effectué",
             style: TextStyle(
-              color: DefaultColors.ink,
+              color: DefaultColors.inkerwhi,
               fontSize: 18,
               fontWeight: FontWeight.w600,
             ),
@@ -294,7 +294,7 @@ class _NoScanYet extends StatelessWidget {
           SizedBox(height: 8),
           Text(
             "Lancez une analyse depuis la page Scan pour voir les résultats ici.",
-            style: TextStyle(color: DefaultColors.muted, fontSize: 13),
+            style: TextStyle(color: DefaultColors.inkerwhi, fontSize: 13),
           ),
           SizedBox(height: 20),
           _NewScanButton(label: "Aller au scan"),
@@ -342,7 +342,7 @@ class _ListPanel extends StatelessWidget {
                     child: Text(
                       "Aucun logiciel dans ce filtre",
                       style: TextStyle(
-                        color: DefaultColors.muted,
+                        color: DefaultColors.inkerwhi,
                         fontSize: 13,
                       ),
                     ),
@@ -525,7 +525,7 @@ class _DetailPanel extends StatelessWidget {
                             TextSpan(
                               text: current.softwareName,
                               style: const TextStyle(
-                                color: DefaultColors.ink,
+                                color: DefaultColors.inkerwhi,
                                 fontSize: 22,
                                 fontWeight: FontWeight.w700,
                               ),
@@ -534,7 +534,7 @@ class _DetailPanel extends StatelessWidget {
                               text: "  v${current.version}",
                               style: const TextStyle(
                                 fontFamily: "JetBrainsMono",
-                                color: DefaultColors.muted,
+                                color: DefaultColors.inkerwhi,
                                 fontSize: 13,
                               ),
                             ),
@@ -546,7 +546,7 @@ class _DetailPanel extends StatelessWidget {
                         current.foundPath,
                         style: const TextStyle(
                           fontFamily: "JetBrainsMono",
-                          color: DefaultColors.muted,
+                          color: DefaultColors.inkerwhi,
                           fontSize: 12,
                         ),
                       ),
@@ -557,7 +557,7 @@ class _DetailPanel extends StatelessWidget {
                 StatusBadge(
                   text:
                       "Correspondance : ${current.matchPercent.toStringAsFixed(0)} %",
-                  background: DefaultColors.border,
+                  //background: DefaultColors.border,
                   foreground: DefaultColors.ink,
                 ),
                 const SizedBox(width: 8),
@@ -629,7 +629,7 @@ class _VulnerabilityCard extends StatelessWidget {
                   vulnerability.cveId,
                   style: const TextStyle(
                     fontFamily: "JetBrainsMono",
-                    color: DefaultColors.ink,
+                    color: DefaultColors.inkerwhi,
                     fontSize: 13,
                     fontWeight: FontWeight.w600,
                   ),

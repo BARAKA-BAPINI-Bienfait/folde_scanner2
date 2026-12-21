@@ -13,30 +13,59 @@ class AppShell extends StatelessWidget {
   Widget build(BuildContext context) {
     final navigation = GetIt.instance<AppNavigation>();
     return Scaffold(
-      body: Padding(
-        padding: const EdgeInsets.all(16),
-        child: Row(
-          children: [
-            const Sidebar(),
-            const SizedBox(width: 16),
-            Expanded(
-              child: Container(
-                decoration: BoxDecoration(
-                  color: DefaultColors.surface,
-                  borderRadius: BorderRadius.circular(20),
-                ),
-                child: ListenableBuilder(
-                  listenable: navigation,
-                  builder: (context, _) => IndexedStack(
-                    index: navigation.index,
-                    children: const [ScanPage(), ResultsPage()],
-                  ),
+      body: Row(
+        children: [
+          const Sidebar(),
+          // const SizedBox(width: 16),
+
+          Expanded(
+            child: Container(
+              //decoration: BoxDecoration(color: DefaultColors.surface),
+              decoration: BoxDecoration(color: DefaultColors.background),
+              child: ListenableBuilder(
+                listenable: navigation,
+                builder: (context, _) => IndexedStack(
+                  index: navigation.index,
+                  children: const [ScanPage(), ResultsPage()],
                 ),
               ),
             ),
-          ],
-        ),
+          ),
+        ],
       ),
     );
   }
 }
+
+// class AppShell extends StatelessWidget {
+//   const AppShell({super.key});
+
+//   @override
+//   Widget build(BuildContext context) {
+//     final navigation = GetIt.instance<AppNavigation>();
+//     return Scaffold(
+//       body: Padding(
+//         padding: const EdgeInsets.all(16),
+//         child: Row(
+//           children: [
+//             const Sidebar(),
+//             const SizedBox(width: 16),
+
+//             Expanded(
+//               child: Container(
+//                 decoration: BoxDecoration(color: DefaultColors.surface),
+//                 child: ListenableBuilder(
+//                   listenable: navigation,
+//                   builder: (context, _) => IndexedStack(
+//                     index: navigation.index,
+//                     children: const [ScanPage(), ResultsPage()],
+//                   ),
+//                 ),
+//               ),
+//             ),
+//           ],
+//         ),
+//       ),
+//     );
+//   }
+// }

@@ -136,7 +136,7 @@ class _SignaturesCard extends StatelessWidget {
                     child: Text(
                       "Signatures",
                       style: TextStyle(
-                        color: DefaultColors.ink,
+                        color: DefaultColors.inkerwhi,
                         fontSize: 18,
                         fontWeight: FontWeight.w600,
                       ),
@@ -145,10 +145,10 @@ class _SignaturesCard extends StatelessWidget {
                   SyncBadge(status: viewModel.syncStatus),
                 ],
               ),
-              const SizedBox(height: 16),
+              const SizedBox(height: 14),
               Container(
                 width: double.infinity,
-                padding: const EdgeInsets.all(14),
+                padding: const EdgeInsets.all(10),
                 decoration: BoxDecoration(
                   color: DefaultColors.field,
                   borderRadius: BorderRadius.circular(12),
@@ -159,7 +159,7 @@ class _SignaturesCard extends StatelessWidget {
                     Text(
                       "$count signature${count > 1 ? "s" : ""} en local",
                       style: const TextStyle(
-                        color: DefaultColors.ink,
+                        color: DefaultColors.inkerwhi,
                         fontSize: 15,
                         fontWeight: FontWeight.w600,
                       ),
@@ -169,14 +169,14 @@ class _SignaturesCard extends StatelessWidget {
                       "Dernière mise à jour : "
                       "${lastSync == null ? "Jamais" : formatDateTime(lastSync)}",
                       style: const TextStyle(
-                        color: DefaultColors.muted,
+                        color: DefaultColors.inkerwhi,
                         fontSize: 12,
                       ),
                     ),
                   ],
                 ),
               ),
-              const SizedBox(height: 16),
+              const SizedBox(height: 14),
               const Spacer(),
               Align(
                 alignment: Alignment.centerRight,
@@ -221,7 +221,7 @@ class _FolderCard extends StatelessWidget {
                         Text(
                           "Dossier à scanner",
                           style: TextStyle(
-                            color: DefaultColors.ink,
+                            color: DefaultColors.inkerwhi,
                             fontSize: 18,
                             fontWeight: FontWeight.w600,
                           ),
@@ -229,7 +229,7 @@ class _FolderCard extends StatelessWidget {
                         Text(
                           "Répertoire racine des logiciels installés",
                           style: TextStyle(
-                            color: DefaultColors.muted,
+                            color: DefaultColors.inkerwhi,
                             fontSize: 12,
                           ),
                         ),
@@ -261,7 +261,7 @@ class _FolderCard extends StatelessWidget {
                           fontSize: 13,
                           color: path == null
                               ? DefaultColors.muted
-                              : DefaultColors.ink,
+                              : DefaultColors.inkerwhi,
                         ),
                       ),
                     ),
@@ -289,7 +289,7 @@ class _FolderCard extends StatelessWidget {
                     child: Text(
                       "Sous-dossiers inclus automatiquement",
                       style: TextStyle(
-                        color: DefaultColors.muted,
+                        color: DefaultColors.inkerwhi,
                         fontSize: 12,
                       ),
                     ),
@@ -388,7 +388,7 @@ class _ActionCard extends StatelessWidget {
                 Text(
                   title,
                   style: const TextStyle(
-                    color: DefaultColors.ink,
+                    color: DefaultColors.inkerwhi,
                     fontSize: 16,
                     fontWeight: FontWeight.w600,
                   ),
@@ -397,7 +397,7 @@ class _ActionCard extends StatelessWidget {
                 Text(
                   subtitle,
                   style: const TextStyle(
-                    color: DefaultColors.muted,
+                    color: DefaultColors.inkerwhi,
                     fontSize: 13,
                   ),
                 ),
@@ -411,7 +411,7 @@ class _ActionCard extends StatelessWidget {
               backgroundColor: DefaultColors.accent,
               foregroundColor: Colors.white,
               disabledBackgroundColor: DefaultColors.field,
-              disabledForegroundColor: DefaultColors.muted,
+              disabledForegroundColor: DefaultColors.inkerwhi,
               shape: const StadiumBorder(),
               padding: const EdgeInsets.symmetric(horizontal: 22, vertical: 16),
             ),
@@ -468,7 +468,7 @@ class _ActionCard extends StatelessWidget {
               OutlinedButton.icon(
                 onPressed: viewModel.isCancelling ? null : viewModel.cancelScan,
                 style: OutlinedButton.styleFrom(
-                  foregroundColor: DefaultColors.ink,
+                  foregroundColor: DefaultColors.inkerwhi,
                   side: const BorderSide(color: DefaultColors.border),
                   shape: const StadiumBorder(),
                   padding: const EdgeInsets.symmetric(
@@ -489,7 +489,7 @@ class _ActionCard extends StatelessWidget {
             child: LinearProgressIndicator(
               value: progress.total == 0 ? null : progress.fraction,
               minHeight: 8,
-              color: DefaultColors.accent,
+              color: DefaultColors.inkerwhi,
               backgroundColor: DefaultColors.field,
             ),
           ),

@@ -7,7 +7,8 @@ Future<void> initWindow() async {
   await windowManager.waitUntilReadyToShow(
     const WindowOptions(
       title: "FoldScan",
-      size: Size(1280, 800),
+      //size: Size(1280, 800),
+      size: Size(1280, 720),
       minimumSize: Size(1100, 700),
       center: true,
     ),

@@ -27,7 +27,8 @@ class NoticeBanner extends StatelessWidget {
       padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
       decoration: BoxDecoration(
         color: background,
-        borderRadius: BorderRadius.circular(12),
+        //borderRadius: BorderRadius.circular(12),
+        borderRadius: BorderRadius.circular(10),
       ),
       child: Row(
         children: [
@@ -56,7 +57,7 @@ class NoticeBanner extends StatelessWidget {
             ),
           ],
           if (onClose != null) ...[
-            const SizedBox(width: 12),
+            const SizedBox(width: 10),
             GestureDetector(
               onTap: onClose,
               child: Icon(Icons.close, color: foreground, size: 16),
