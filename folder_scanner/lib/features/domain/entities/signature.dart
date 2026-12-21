@@ -23,7 +23,7 @@ class Signature extends Equatable {
 
   bool get hasVulnerabilities => vulnerabilities.isNotEmpty;
 
-  // Pourcentage (0 à 100) des chemins de la signature retrouvés dans [foundPaths]
+  // Pourcentage (0 à 100) des chemins de la signature retrouvés
   double matchPercent(Set<String> foundPaths) {
     if (entries.isEmpty) return 0;
     final found = entries.where((e) => foundPaths.contains(e.path)).length;

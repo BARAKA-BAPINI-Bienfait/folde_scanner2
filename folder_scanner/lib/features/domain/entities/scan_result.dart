@@ -31,7 +31,7 @@ class ScanResult extends Equatable {
         .reduce((a, b) => a.index >= b.index ? a : b);
   }
 
-  // Les failles de la plus grave à la moins grave
+  // Les failles de la plus grave a la moins grave
   List<Vulnerability> get sortedVulnerabilities {
     final sorted = [...vulnerabilities];
     sorted.sort((a, b) => b.severity.index.compareTo(a.severity.index));
